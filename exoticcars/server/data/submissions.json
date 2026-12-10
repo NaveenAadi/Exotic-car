@@ -1,0 +1,36 @@
+{
+  "registrations": [
+    {
+      "id": "REG-1796843088488",
+      "fullName": "haji",
+      "email": "raees123@gmail.com",
+      "phone": "03232323",
+      "licenseNumber": "121212",
+      "preferredCar": "sports",
+      "pickupDate": "2026-12-11",
+      "returnDate": "2026-12-19",
+      "createdAt": "2026-12-09T19:04:48.488Z"
+    }
+  ],
+  "contacts": [
+    {
+      "id": "MSG-1796843123545",
+      "name": "klkdkp",
+      "email": "jhidjod@gmail.com",
+      "subject": "rent",
+      "message": "i need a car",
+      "createdAt": "2026-12-09T19:05:23.545Z"
+    }
+  ],
+  "bookings": [
+    {
+      "id": "BK-1796843088491",
+      "registrationId": "REG-1796843088488",
+      "preferredCar": "sports",
+      "pickupDate": "2026-12-11",
+      "returnDate": "2026-12-19",
+      "status": "pending",
+      "createdAt": "2026-12-09T19:04:48.488Z"
+    }
+  ]
+}
